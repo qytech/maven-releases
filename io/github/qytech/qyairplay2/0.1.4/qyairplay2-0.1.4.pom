@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.qytech</groupId>
+  <artifactId>qyairplay2</artifactId>
+  <version>0.1.4</version>
+  <packaging>aar</packaging>
+  <name>QYAirPlay2 Android SDK</name>
+  <description>AirPlay audio receiver for Android with playback control, metadata and volume integration.</description>
+  <url>https://github.com/qytech/qyairplay2</url>
+  <inceptionYear>2021</inceptionYear>
+  <licenses>
+    <license>
+      <name>LGPL-3.0-or-later</name>
+      <url>https://www.gnu.org/licenses/lgpl-3.0.html</url>
+    </license>
+    <license>
+      <name>MPL-2.0</name>
+      <url>https://www.mozilla.org/MPL/2.0/</url>
+    </license>
+    <license>
+      <name>QYTech Native Source Grant</name>
+      <url>https://repo.maven.apache.org/maven2/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4-sources.jar</url>
+    </license>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://spdx.org/licenses/Apache-2.0.html</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>qytech</id>
+      <name>qytech</name>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/qytech/qyairplay2.git</connection>
+    <developerConnection>scm:git:ssh://github.com/qytech/qyairplay2.git</developerConnection>
+    <url>https://github.com/qytech/qyairplay2</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib</artifactId>
+      <version>2.4.20</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-parcelize-runtime</artifactId>
+      <version>2.4.20</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-serialization-json</artifactId>
+      <version>1.11.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>androidx.core</groupId>
+      <artifactId>core-ktx</artifactId>
+      <version>1.19.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib-jdk8</artifactId>
+      <version>2.4.20</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-coroutines-android</artifactId>
+      <version>1.11.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.jakewharton.timber</groupId>
+      <artifactId>timber</artifactId>
+      <version>5.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>

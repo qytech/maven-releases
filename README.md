@@ -27,7 +27,7 @@ dependencies {
     implementation("io.github.qytech:qyairplay2:0.1.4")
     implementation("io.github.qytech:roon:0.1.9")
     implementation("io.github.qytech:screenmirror:0.1.2")
-    implementation("io.github.qytech:qymultiroom:0.0.6")
+    implementation("io.github.qytech:qymultiroom:0.0.7")
 }
 ```
 
@@ -40,6 +40,6 @@ dependencies {
 | `qyairplay2` | AirPlay 2 音频接收（ARM64） | [0.1.4 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar) · [对应源码](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4-sources.jar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar.sha256) |
 | `roon` | Roon 音频接收与分组播放（ARM64） | [0.1.9 AAR](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.9/roon-0.1.9.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.9/roon-0.1.9.aar.sha256) |
 | `screenmirror` | 屏幕采集、投屏与远程输入 | [0.1.2 AAR](https://qytech.github.io/maven-releases/io/github/qytech/screenmirror/0.1.2/screenmirror-0.1.2.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/screenmirror/0.1.2/screenmirror-0.1.2.aar.sha256) |
-| `qymultiroom` | Android 多房间音频 SDK（ARM64） | [0.0.6 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.6/qymultiroom-0.0.6.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.6/qymultiroom-0.0.6.aar.sha256) |
+| `qymultiroom` | Android 多房间音频 SDK（ARM64） | [0.0.7 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.7/qymultiroom-0.0.7.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.7/qymultiroom-0.0.7.aar.sha256) |
 
-qymultiroom 的 Native 组件使用 FFmpeg、SACD Ripper 和 Snapcast 等开源软件。0.0.6 的对应源码包包含上游源码、QY Native 修改、补丁和重建脚本。[Native 源码下载](https://github.com/qytech/maven-releases/releases/download/qymultiroom-0.0.6/qymultiroom-0.0.6-native-sources.zip) · [组件许可证及源码校验值](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.6/qymultiroom-0.0.6-notices.zip)
+qymultiroom 的 Native 组件使用 FFmpeg、SACD Ripper 和 Snapcast 等开源软件。0.0.7 的对应源码包包含上游源码、QY Native 修改、补丁和重建脚本。[Native 源码下载](https://github.com/qytech/maven-releases/releases/download/qymultiroom-0.0.7/qymultiroom-0.0.7-native-sources.zip) · [组件许可证及源码校验值](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.7/qymultiroom-0.0.7-notices.zip)

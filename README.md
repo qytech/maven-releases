@@ -22,7 +22,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("io.github.qytech:audioplayer:1.2.12")
+    implementation("io.github.qytech:audioplayer:1.2.14")
     implementation("io.github.qytech:networkstorage:0.1.12")
     implementation("io.github.qytech:qyairplay2:0.1.4")
     implementation("io.github.qytech:roon:0.1.9")
@@ -35,7 +35,7 @@ dependencies {
 
 | SDK | 用途 | 制品 | 校验值 |
 | --- | --- | --- | --- |
-| `audioplayer` | 音频播放 | [1.2.12 AAR](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.12/audioplayer-1.2.12.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.12/audioplayer-1.2.12.aar.sha256) |
+| `audioplayer` | 音频播放 | [1.2.14 AAR](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.14/audioplayer-1.2.14.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.14/audioplayer-1.2.14.aar.sha256) |
 | `networkstorage` | SMB 和 NFS 网络存储访问 | [0.1.12 AAR](https://qytech.github.io/maven-releases/io/github/qytech/networkstorage/0.1.12/networkstorage-0.1.12.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/networkstorage/0.1.12/networkstorage-0.1.12.aar.sha256) |
 | `qyairplay2` | AirPlay 2 音频接收（ARM64） | [0.1.4 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar) · [对应源码](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4-sources.jar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar.sha256) |
 | `roon` | Roon 音频接收与分组播放（ARM64） | [0.1.9 AAR](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.9/roon-0.1.9.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.9/roon-0.1.9.aar.sha256) |

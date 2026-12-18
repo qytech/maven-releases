@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qytech",
+    "module": "roon",
+    "version": "0.1.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "roon-0.1.11.aar",
+          "url": "roon-0.1.11.aar",
+          "size": 861421,
+          "sha512": "1362a9a600e255028242102a537e47bc12865dfd5bfe6c6e565796c923189d2ba2186222871f2b9398af848c139bcb7e9236a08c7d870d52040d4ae828297fb3",
+          "sha256": "bd2d3e4f82ef792e7a287f91d5736e0dea210b563094a6179eab5ea3eaab02c4",
+          "sha1": "cc2c3390107644352e40d9968461e5250eedf03c",
+          "md5": "1e44f11db5becaec6bf099efa611652a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "com.jakewharton.timber",
+          "module": "timber",
+          "version": {
+            "requires": "5.0.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "roon-0.1.11.aar",
+          "url": "roon-0.1.11.aar",
+          "size": 861421,
+          "sha512": "1362a9a600e255028242102a537e47bc12865dfd5bfe6c6e565796c923189d2ba2186222871f2b9398af848c139bcb7e9236a08c7d870d52040d4ae828297fb3",
+          "sha256": "bd2d3e4f82ef792e7a287f91d5736e0dea210b563094a6179eab5ea3eaab02c4",
+          "sha1": "cc2c3390107644352e40d9968461e5250eedf03c",
+          "md5": "1e44f11db5becaec6bf099efa611652a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "roon-0.1.11-sources.jar",
+          "url": "roon-0.1.11-sources.jar",
+          "size": 53110,
+          "sha512": "df85d992cb3fc310842bd210e2bfc07db9d5bbf333b45bb49254875c316fa7b01f1fb9a5e04ad7bf93a9509adbcc2dab6a273ea00013a108a6329f21313079c7",
+          "sha256": "b197bb550a93b66e5041e6ce037bd9c1a249303a60212cddd7dd146f26101079",
+          "sha1": "6c9e3633218fa3b6371485915ced773743fcc976",
+          "md5": "c4c4340dc6d4cc07a222fa6ffd7f4f07"
+        }
+      ]
+    }
+  ]
+}

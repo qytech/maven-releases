@@ -25,7 +25,7 @@ dependencies {
     implementation("io.github.qytech:audioplayer:1.2.14")
     implementation("io.github.qytech:cdrom:0.2.12")
     implementation("io.github.qytech:networkstorage:0.1.12")
-    implementation("io.github.qytech:qyairplay2:0.1.4")
+    implementation("io.github.qytech:qyairplay2:0.1.5")
     implementation("io.github.qytech:roon:0.1.11")
     implementation("io.github.qytech:screenmirror:0.1.2")
     implementation("io.github.qytech:qymultiroom:0.0.7")
@@ -39,7 +39,7 @@ dependencies {
 | `audioplayer` | 音频播放 | [1.2.14 AAR](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.14/audioplayer-1.2.14.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/audioplayer/1.2.14/audioplayer-1.2.14.aar.sha256) |
 | `cdrom` | USB 光驱控制、CD 播放与抓轨（ARM64） | [0.2.12 AAR](https://qytech.github.io/maven-releases/io/github/qytech/cdrom/0.2.12/cdrom-0.2.12.aar) · [对应源码](https://qytech.github.io/maven-releases/io/github/qytech/cdrom/0.2.12/cdrom-0.2.12-sources.jar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/cdrom/0.2.12/cdrom-0.2.12.aar.sha256) |
 | `networkstorage` | SMB 和 NFS 网络存储访问 | [0.1.12 AAR](https://qytech.github.io/maven-releases/io/github/qytech/networkstorage/0.1.12/networkstorage-0.1.12.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/networkstorage/0.1.12/networkstorage-0.1.12.aar.sha256) |
-| `qyairplay2` | AirPlay 2 音频接收（ARM64） | [0.1.4 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar) · [对应源码](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4-sources.jar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.4/qyairplay2-0.1.4.aar.sha256) |
+| `qyairplay2` | AirPlay 2 音频接收（ARM64） | [0.1.5 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.5/qyairplay2-0.1.5.aar) · [对应源码](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.5/qyairplay2-0.1.5-sources.jar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qyairplay2/0.1.5/qyairplay2-0.1.5.aar.sha256) |
 | `roon` | Roon 音频接收与分组播放（ARM64） | [0.1.11 AAR](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.11/roon-0.1.11.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/roon/0.1.11/roon-0.1.11.aar.sha256) |
 | `screenmirror` | 屏幕采集、投屏与远程输入 | [0.1.2 AAR](https://qytech.github.io/maven-releases/io/github/qytech/screenmirror/0.1.2/screenmirror-0.1.2.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/screenmirror/0.1.2/screenmirror-0.1.2.aar.sha256) |
 | `qymultiroom` | Android 多房间音频 SDK（ARM64） | [0.0.7 AAR](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.7/qymultiroom-0.0.7.aar) | [SHA-256](https://qytech.github.io/maven-releases/io/github/qytech/qymultiroom/0.0.7/qymultiroom-0.0.7.aar.sha256) |

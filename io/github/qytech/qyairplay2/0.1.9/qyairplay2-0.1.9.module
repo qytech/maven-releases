@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qytech",
+    "module": "qyairplay2",
+    "version": "0.1.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qyairplay2-0.1.9.aar",
+          "url": "qyairplay2-0.1.9.aar",
+          "size": 2117347,
+          "sha512": "a93343d58dbf710b0237d399c9c295d445dbf90bf5472a2c1ec8d79fd75646f061736e3b076ee91c53a1fb2daa95f34a8ac1a653d4020cf420468813b4285021",
+          "sha256": "3b45089c63e37809fc857644d0cdf85919dda5372069bcd4f10d112fe7019377",
+          "sha1": "3e5cc91bfccbf67a847d9f33451c4e13b35da47a",
+          "md5": "f59a8440bfcb7f80cb357d9105aaa4a7"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.jakewharton.timber",
+          "module": "timber",
+          "version": {
+            "requires": "5.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qyairplay2-0.1.9.aar",
+          "url": "qyairplay2-0.1.9.aar",
+          "size": 2117347,
+          "sha512": "a93343d58dbf710b0237d399c9c295d445dbf90bf5472a2c1ec8d79fd75646f061736e3b076ee91c53a1fb2daa95f34a8ac1a653d4020cf420468813b4285021",
+          "sha256": "3b45089c63e37809fc857644d0cdf85919dda5372069bcd4f10d112fe7019377",
+          "sha1": "3e5cc91bfccbf67a847d9f33451c4e13b35da47a",
+          "md5": "f59a8440bfcb7f80cb357d9105aaa4a7"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qyairplay2-0.1.9-sources.jar",
+          "url": "qyairplay2-0.1.9-sources.jar",
+          "size": 1375920,
+          "sha512": "91ee27ca7584d56b0da85ddb7886772abc920347b1ab2fbb9997d52017edda75e7f3dbcee8c5905f279fbbf7c3668c0f3f91b5b694c6be049bb8b4b8ccf367f1",
+          "sha256": "b4d57bf3e43c062cc4df830e5429f11b7dd099e951aaa574874edadba38bc0ed",
+          "sha1": "9477fdcc00d6e5d6ca2cb555853870489926a75a",
+          "md5": "f9d70b2e51e4e00b18f7485bcf37958d"
+        }
+      ]
+    }
+  ]
+}
